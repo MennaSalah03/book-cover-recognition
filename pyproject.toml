@@ -1,0 +1,20 @@
+[project]
+name = "book-recs-by-cover-ml"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "mennasalah", email = "menna.skh2003@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "kagglehub[pandas-datasets]>=1.0.4",
+    "pandas>=3.1.2",
+]
+
+[project.scripts]
+book-recs-by-cover-ml = "book_recs_by_cover_ml:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
